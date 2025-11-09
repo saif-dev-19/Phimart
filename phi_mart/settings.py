@@ -87,6 +87,7 @@ WSGI_APPLICATION = 'phi_mart.wsgi.app'
 
 
 CORS_ALLOWED_ORIGINS = [
+    "https://phimart-client-e.vercel.app",
     "http://localhost:5173",
     
 ]
